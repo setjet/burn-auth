@@ -1,5 +1,5 @@
 {
-  "client_id": "https://setjet.github.io/burn-oauth/mcp-client.json",
+  "client_id": "https://setjet.github.io/burn-auth/mcp-client.json",
   "client_name": "Burn",
   "redirect_uris": ["http://127.0.0.1:28417/mcp-auth"],
   "grant_types": ["authorization_code", "refresh_token"],
